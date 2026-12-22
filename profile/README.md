@@ -196,7 +196,7 @@ Open issues, submit PRs, or start a discussion. We review actively.
 ## Contact
 
 **Email:** [rv@mirastacklabs.ai](mailto:rv@mirastacklabs.ai)  
-**LinkedIn:** [company/mirastacklabs](https://www.linkedin.com/company/mirastacklabs)  
+**LinkedIn:** [company/mirastacklabs](https://www.linkedin.com/company/mirastack-labs)  
 
 ---
 
